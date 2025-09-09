@@ -3,7 +3,7 @@ description:
 globs: *.ts, *.tsx, src/**/*.{ts,tsx,js,json}, App.tsx,
 alwaysApply: false
 ---
-# NativeCraft - Project Architecture & Development Rules
+# LaunchPad - Project Architecture & Development Rules
 
 ## 1. Project Structure
 ```
@@ -73,13 +73,13 @@ Define translation keys in both language files:
 // src/lang/en.json
 {
     "LOGIN": "Login",
-    "WELCOME_MESSAGE": "Welcome to NativeCraft"
+    "WELCOME_MESSAGE": "Welcome to LaunchPad"
 }
 
 // src/lang/ar.json
 {
     "LOGIN": "تسجيل الدخول",
-    "WELCOME_MESSAGE": "مرحبًا بك في NativeCraft"
+    "WELCOME_MESSAGE": "مرحبًا بك في LaunchPad"
 }
 ```
 
